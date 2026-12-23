@@ -7,7 +7,7 @@
 What kind of show do you want to make? 
 
 
-* **What artform is it?** Circus, street arts, spectacle? Something else? Some combination of artforms? If it's an aerial show, check out [Creating an aerial show]().
+* **What artform is it?** Circus, street arts, spectacle? Something else? Some combination of artforms? If it's an aerial show, check out [Creating an aerial show](./creating-an-aerial-show.md).
 * **What is it about?** Is it built around an idea or a theme? Does it "say" something about a topic, does it have a "message"? It's okay if it doesn't – not every show needs to be "about" something.   
 * **Where do they see it?** Is it a ticketed show in a theatre? (If so, see [TODO Creating for theatre spaces](./creating-a-theatre-show.md).) Is it an outdoor show in public spaces? (If so, see [TODO Creating a street show](./creating-a-street-show.md)).   
 * **What do you want the audience to feel?** Is it funny? Is it sad? Does it make people want to get up and dance? Knowing how you want people to feel will help steer your creative decisions during the process, and will help later when it comes to promoting and marketing your work.
@@ -25,4 +25,4 @@ You have a few ideas already, and that's enough to start with. More will become 
 
 ---
 
-With your answers in mind, it's time to start thinking about [Finding Collaborators](./finding-collaborators.md).
+With your answers in mind, it's time to start thinking about [Finding Collaborators](./../../general//finding-collaborators.md).

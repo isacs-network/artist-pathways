@@ -2,7 +2,7 @@
 
 ### Funding in a Nutshell
 
-TODO: insert short video here, a breakdown of the main categories and types of funding in Ireland
+[TODO: insert short video here, a breakdown of the main categories and types of funding in Ireland]()
 
 
 There are different kinds of funding available, from local, national, and community-focused, to EU and beyond. Funding grants come in all different sizes. 
@@ -19,17 +19,17 @@ See our guides to:
     * [Local authorities/County Council Arts Office funding opportunities]() 
     * [Creative Ireland funding opportunities]() 
 
-**Video Training: The Art of Funding Applications, with Guillaume Cousson of ROGU**
+#### Video Training: The Art of Funding Applications, with Guillaume Cousson of ROGU
+[TODO: Link/embed Guillaume training video]
 ![The Art of Funding Applications with Guillaume Cousson](./img/The-Art-of-Grant-Writing-Poster-Landscape-2-scaled.jpg)
 
 
-**Video Training: How to Write Funding Applications, with Will Flanagan of Alchemy Arts**
-![Will](./img/Funding-Application.png)
+#### Video Training: How to Write Funding Applications, with Will Flanagan of Alchemy Arts
+
+[TODO: Link/embed Will Flanagan funding applications training video]
 
 
-**Video Training: Writing Funding Applications, with Kate Dunne**
-![Kate Dunne](./img/videoframe_1513903.png)
+#### Video Training: Writing Funding Applications, with Kate Dunne
+[TODO: Link/embed Kate Dunne funding applications training video]
 
 ---
-
-Next: [applying for residencies](./applying-for-residencies.md)

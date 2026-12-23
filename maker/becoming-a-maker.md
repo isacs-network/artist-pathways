@@ -11,4 +11,4 @@ There are no college courses in Ireland *specifically* for learning spectacle ma
 
 While these courses don't teach for a making context specifically, they do develop **conceptual design skills**. They can make you an **artist**, but it's up to you to become a **maker**. 
 
-For practical, hands-on spectacle skills development, the most important thing is being around other makers. 
+For practical, hands-on spectacle skills development, the most important thing is being around other makers. See [Gaining Maker Experience](./gaining-maker-experience.md).

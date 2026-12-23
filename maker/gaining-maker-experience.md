@@ -33,3 +33,7 @@ Birr Vintage Week has an internship programme.
 
 Longford Lights has an internship programme. 
  
+### Performing
+Makers who are performers as well are better makers because of it. They have a better understanding of what it's like to actually wear the costumes, masks, floats and so on, and to move in them. This enters into your thinking when making, allowing you to approach the design differently. 
+
+It also helps inspire the other performers, especially community casts, when you're out there with them rather than just watching from the sidelines.

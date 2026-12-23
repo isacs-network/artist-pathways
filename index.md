@@ -1,14 +1,20 @@
 ## Artist Pathways
 
-1. The Performing Artist
-    * [**Performing commercially**](./performing-commercially.md) 
-    * [**Creating a show**](./creating-a-show.md)
-    * [TODO - Touring your work](./touring-your-work.md)
-1. The Maker
-    * [**Working as a maker**](./working-as-a-maker.md)
-    * [TODO Touring your work](./touring-your-work.md)
-1. The Teacher
-    * [TODO Teaching commercially](#teaching-commercially)
-    * [TODO Starting your own classes](#starting-your-own-classes)
-1. The Aspiring
-    * [TODO Getting started](#getting-started)
+### The Performing Artist
+1.   [**Creating a show**](./performer/create-a-show/creating-a-show.md)
+
+1. [**Performing commercially**](./performer/commercial/performing-commercially.md) 
+
+1. [TODO - Touring your work](./general/touring-your-work.md)
+
+### The Maker
+1. [**Working as a maker**](./maker/working-as-a-maker.md)
+
+1. [TODO Touring your work](./general/touring-your-work.md)
+
+### The Teacher
+1. [TODO Teaching commercially](#teaching-commercially)
+1. [TODO Starting your own classes](#starting-your-own-classes)
+
+### The Aspiring
+1. [TODO Getting started](#getting-started)

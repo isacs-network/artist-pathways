@@ -1,5 +1,7 @@
 ## Creating a Promo Pack
 
+**TODO: write this whole page**
+
 Guide on creating a promo pack for a show and making yourself easy to book.
 
 Good quality images, marketing text (various lengths), performer bio (various lengths), trailer video (various formats/lengths).
