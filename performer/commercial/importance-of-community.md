@@ -1,0 +1,7 @@
+## The Importance of Community
+
+If you're just starting out, look for community. Most of the college juggling/circus societies in Ireland are open to non-students joining their practice sessions. These societies are great for training your skills while having fun, learning from other people, and making connections in the community. There are also various aerial studios and other circus centres around Ireland where you might find a similar space. 
+
+Social community, i.e. *non-commercial* community, can lead to commercial opportunities. The Dublin Fire Community, for example, is a semi-regular social meetup for fire enthusiasts to practice together. Multiple professional collaborations and performance groups have grown out of this informal gathering, because the performers know and trust each other, and have gotten very used to practicing, performing, and working together in this casual setting. They become very familiar with the particulars of each other's skills, so when someone has an idea for a new piece, or someone needs another performer to fill in at a gig, they know where to go and who to ask. 
+
+> "If you want to go fast, go alone. If you want to go far, go together." - African Proverb
